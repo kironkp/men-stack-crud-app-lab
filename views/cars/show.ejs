@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= car.name %>></title>
+</head>
+<body>
+    <h1><%= car.name %></h1>
+    <% if(car.isReadyToDrive === true) { %>
+        <p>This car is ready to drive!</p>
+    <% } else { %>
+        <p>This car is NOT ready to drive!</p>
+    <% } %>
+    <form action="/cars/<%=car.id%>?_method=DELETE" method="POST">
+        <button type="submit">Delete <%= car.name %></button>
+    </form>
+    <a href="/cars/<%= car._id%>/edit">EDIT</a>
+    <a href="/cars">Back to Cars</a>
+</body>
+</html>
