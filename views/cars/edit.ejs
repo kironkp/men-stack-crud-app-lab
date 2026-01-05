@@ -8,8 +8,14 @@
 <body>
     <h1>Edit <%= car.name %></h1>
     <form action="/cars/<%= car._id %>?_method=PUT" method="POST">
-        <label for="name">Name:</label>
-        <input type="text" name="name" id="name" value ="<%= car.name %>" />
+        <label for="make">Make:</label>
+        <input type="text" name="make" id="make" value ="<%= car.make %>" />
+
+        <label for="model">Model:</label>
+        <input type="text" name="model" id="model" value ="<%= car.model %>" />
+
+        <label for="year">Year:</label>
+        <input type="text" name="year" id="year" value ="<%= car.year %>" />
 
         <label for="isReadyToDrive">Ready to Drive?</label>
         <input type="checkbox" name="isReadyToDrive" id="isReadyToDrive" <% if(car.isReadyToDrive) { %> checked <% } %>/>

@@ -2,7 +2,9 @@ const mongoose = require('mongoose')
 
 // SCHEMA
 const carSchema = new mongoose.Schema({
-    name: String,
+    make: String,
+    model: String,
+    year: String,
     isReadyToDrive: Boolean,
 })
 

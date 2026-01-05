@@ -6,7 +6,8 @@
     <title><%= car.name %>></title>
 </head>
 <body>
-    <h1><%= car.name %></h1>
+    <h1><%= car.make %> <%= car.model %></h1>
+    <h2><%= car.year %></h1>
     <% if(car.isReadyToDrive === true) { %>
         <p>This car is ready to drive!</p>
     <% } else { %>
@@ -15,7 +16,7 @@
     <form action="/cars/<%=car.id%>?_method=DELETE" method="POST">
         <button type="submit">Delete <%= car.name %></button>
     </form>
-    <a href="/cars/<%= car._id%>/edit">EDIT</a>
+    <a href="/cars/<%= car._id%>/edit">Edit</a>
     <a href="/cars">Back to Cars</a>
 </body>
 </html>

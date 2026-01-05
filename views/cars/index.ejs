@@ -12,10 +12,11 @@
         <% cars.forEach(car => { %>
             <li>
                 <a href='/cars/<%= car._id %>'>
-                <%= car.name %>
+                <%= car.make %> <%= car.model %> - <%= car.year %>
                 </a>
             </li>
         <% }) %>
     </ul>
+    <a href="/">Back to Home</a>
 </body>
 </html>
